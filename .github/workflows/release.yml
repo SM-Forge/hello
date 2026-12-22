@@ -1,0 +1,11 @@
+name: release
+on:
+  push: { tags: ["v*.*.*"] }
+permissions: { contents: read, packages: write, pull-requests: read }
+jobs:
+  release:
+    uses: SM-Forge/deployment-workflows/.github/workflows/ci-release.yml@v1
+    with:
+      service-name: ${{ github.event.repository.name }}
+    secrets:
+      automation-app-private-key: ${{ secrets.AUTOMATION_APP_PRIVATE_KEY }}

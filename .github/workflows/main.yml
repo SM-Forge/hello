@@ -1,0 +1,11 @@
+name: main
+on:
+  push: { branches: [main] }
+permissions: { contents: read, packages: write, pull-requests: read }
+jobs:
+  main:
+    uses: SM-Forge/deployment-workflows/.github/workflows/ci-main-node.yml@v1
+    with:
+      service-name: ${{ github.event.repository.name }}
+    secrets:
+      sonar-token: ${{ secrets.SONAR_TOKEN }}
