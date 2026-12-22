@@ -4,7 +4,7 @@ on:
 permissions: { contents: read, packages: write, pull-requests: read }
 jobs:
   pr:
-    uses: SM-Forge/deployment-workflows/.github/workflows/ci-pr-node.yml@45c4cf7593f209482a79f7945442b3ca2e39ed4e # v1.0.3
+    uses: SM-Forge/deployment-workflows/.github/workflows/ci-pr-node.yml@1b216a4065c86e752e611cc29e2130a0760c694d # v1.0.4-rc
     with:
       service-name: ${{ github.event.repository.name }}
     secrets:
