@@ -1,4 +1,4 @@
-# service (TypeScript template)
+# hello
 
 Created from `SM-Forge/template-service-typescript`. Follow
 [add-a-service](https://github.com/SM-Forge/platform/blob/main/plugins/platform-ops/skills/platform-ops/references/rulebook/add-a-service.md)

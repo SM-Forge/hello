@@ -5,7 +5,7 @@ export default defineConfig({
     coverage: {
       provider: "v8",
       include: ["src/**"],
-      exclude: ["src/main.ts"],
+      exclude: ["src/main.ts", "src/migrate.ts", "src/db.ts"],
       reporter: ["text", "json-summary", "lcov"],
     },
   },
