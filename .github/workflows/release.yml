@@ -4,7 +4,7 @@ on:
 permissions: { contents: read, packages: write, pull-requests: read }
 jobs:
   release:
-    uses: SM-Forge/deployment-workflows/.github/workflows/ci-release.yml@v1
+    uses: SM-Forge/deployment-workflows/.github/workflows/ci-release.yml@eec6a15bc8c6267fc186e2575c69edfb8d97902e # v1.0.1
     with:
       service-name: ${{ github.event.repository.name }}
     secrets:
